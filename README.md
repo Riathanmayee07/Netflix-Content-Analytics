@@ -112,5 +112,3 @@ Run the notebooks in the following order:
 ## 👤 Author
 
 **Ria Thanmayee Vaddepalli**
-
-Chemical Engineering | Data Analytics | Machine Learning
